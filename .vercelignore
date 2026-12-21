@@ -1,0 +1,8 @@
+.git/
+.env*
+BUSINESS-SPEC.md
+REVIEW.md
+README.md
+tests/
+test-results/
+playwright.config.js
